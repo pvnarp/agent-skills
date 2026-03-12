@@ -25,6 +25,16 @@ Skills are markdown files that teach Claude Code how to handle specific tasks in
 | **telemetry** | auto | Observability — error tracking, metrics, logging, analytics |
 | **debug-latency** | auto | Latency diagnosis — trace the full path from action to response |
 | **qa** | `/qa` | QA & user testing — session guides, observation checklists, metrics |
+| **refactor** | auto | Safe refactoring — code smells, transformation patterns, behavior preservation |
+| **migrate** | auto | Migration planning — database, API, dependency, and platform migrations |
+| **security-audit** | auto | Security audit — OWASP Top 10, auth, input validation, secrets, dependencies |
+| **api-design** | auto | API design — REST conventions, error handling, pagination, versioning |
+| **incident** | auto | Incident response — triage, mitigation, root cause analysis, post-mortems |
+| **docs** | `/docs` | Documentation — ADRs, runbooks, API docs, READMEs, doc review |
+| **dependency-update** | auto | Dependency updates — audit, risk assessment, security patches, update plans |
+| **deploy** | auto | Deployment — strategies, pre/post checks, rollback procedures |
+| **estimate** | `/estimate` | Work estimation — task breakdown, complexity, dependencies, risk flags |
+| **onboard** | auto | Project onboarding — codebase overview, key files, architecture, workflows |
 
 **auto** = Claude invokes automatically when relevant. **`/command`** = invoke manually.
 
