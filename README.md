@@ -35,6 +35,16 @@ Skills are markdown files that teach Claude Code how to handle specific tasks in
 | **deploy** | auto | Deployment — strategies, pre/post checks, rollback procedures |
 | **estimate** | `/estimate` | Work estimation — task breakdown, complexity, dependencies, risk flags |
 | **onboard** | auto | Project onboarding — codebase overview, key files, architecture, workflows |
+| **ci-cd** | auto | CI/CD pipelines — stages, caching, secrets, pipeline optimization |
+| **database-design** | auto | Database design — schema modeling, indexing, migrations, query optimization |
+| **accessibility** | auto | Accessibility audit — WCAG 2.1, keyboard nav, screen readers, contrast |
+| **i18n** | auto | Internationalization — string extraction, plurals, RTL, locale formatting |
+| **monitoring** | auto | Monitoring & alerting — golden signals, SLOs, dashboards, alert design |
+| **caching** | auto | Caching strategies — placement, invalidation, stampede prevention, TTL |
+| **logging** | auto | Structured logging — levels, correlation IDs, aggregation, sensitive data |
+| **error-handling** | auto | Error handling — retry logic, circuit breakers, graceful degradation |
+| **config-management** | auto | Configuration — env vars, feature flags, secrets, validation |
+| **containerize** | auto | Containerization — Dockerfiles, multi-stage builds, Compose, security |
 
 **auto** = Claude invokes automatically when relevant. **`/command`** = invoke manually.
 
