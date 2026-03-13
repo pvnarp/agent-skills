@@ -189,6 +189,14 @@ Following the [official best practices](https://platform.claude.com/docs/en/agen
 - **One level of references** - Link from SKILL.md to reference files, not deeper.
 - **Test with real tasks** - Use the skill in a real project before sharing.
 
+## Why This Exists
+
+I kept rebuilding the same skills across different projects. Every time I started something new, I'd write a review skill, an architecture skill, a testing skill... and they'd all end up slightly different but mostly the same.
+
+So I pulled out the ones that kept working well across projects, cleaned them up, and put them here. These have been tested across a mix of backend APIs, frontend apps, CLI tools, and infrastructure work. Some started rough and got better after I noticed where Claude was giving me weak advice and tightened the instructions.
+
+If a skill works for you, great. If it doesn't, open an issue or PR and I'll fix it.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on adding new skills or improving existing ones.
