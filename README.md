@@ -1,108 +1,180 @@
 # Claude Code Skills
 
-A collection of reusable [Claude Code](https://claude.ai/claude-code) skills for software engineering workflows. Drop them into any project's `.claude/skills/` directory and get structured guidance for architecture, code review, debugging, testing, and more.
+A collection of 49 reusable [Claude Code](https://claude.ai/claude-code) skills for software engineering workflows. Drop them into any project's `.claude/skills/` directory and get structured, opinionated guidance for the full engineering lifecycle.
+
+Built to the [Agent Skills](https://agentskills.io) open standard. Compatible with Claude Code, Claude API, Claude Agent SDK, and claude.ai.
 
 ## What Are Skills?
 
-Skills are markdown files that teach Claude Code how to handle specific tasks in your project. When you invoke a skill (e.g., `/review`, `/bug`, `/scope-check`), Claude follows the structured methodology defined in the skill file instead of improvising.
+Skills are markdown files that give Claude domain-specific expertise for your project. Claude loads skill metadata at startup and reads full instructions on demand — only the relevant skill enters the context window. You can invoke skills manually (`/review`, `/scope-check`) or let Claude use them automatically when relevant.
 
-## Skills Included
+For the full spec, see [Agent Skills Overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) and [Best Practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices).
+
+## Skills (49)
+
+### Core Dev Workflow
 
 | Skill | Invoke | Description |
 |-------|--------|-------------|
-| **architect** | auto | System architecture design — diagrams, concurrency models, design decisions |
+| **architect** | auto | System architecture — diagrams, concurrency models, design decisions |
 | **review** | auto | Code review — performance, correctness, security, code quality |
 | **bug** | auto | Bug investigation — categorize, trace root cause, fix, prevent |
 | **testing** | auto | Testing strategy — what to test, how to test, coverage targets |
 | **workflow** | auto | Git workflow — branching, commits, PRs, merge process |
-| **build** | `/build` | Build & deploy — common commands, pre-build checks, release checklist |
+| **build** | `/build` | Build & deploy — multi-language commands, release checklist |
 | **perf** | auto | Performance audit — response time, memory, CPU, database, network |
 | **best-practices** | auto | Code quality — separation of concerns, error handling, thread safety |
 | **scope-check** | `/scope-check` | Feature creep guard — evaluate proposals against core goals |
 | **dev-setup** | `/dev-setup` | Dev environment setup — prerequisites, install, configure, verify |
-| **phase-gate** | `/phase-gate` | Milestone evaluation — deliverables, gate criteria, readiness check |
-| **tech-stack** | auto | Technology decisions — evaluation framework, dependency health checks |
+| **phase-gate** | `/phase-gate` | Milestone evaluation — deliverables, gate criteria, readiness |
+| **tech-stack** | auto | Technology decisions — evaluation framework, dependency health |
 | **telemetry** | auto | Observability — error tracking, metrics, logging, analytics |
-| **debug-latency** | auto | Latency diagnosis — trace the full path from action to response |
-| **qa** | `/qa` | QA & user testing — session guides, observation checklists, metrics |
-| **refactor** | auto | Safe refactoring — code smells, transformation patterns, behavior preservation |
-| **migrate** | auto | Migration planning — database, API, dependency, and platform migrations |
-| **security-audit** | auto | Security audit — OWASP Top 10, auth, input validation, secrets, dependencies |
-| **api-design** | auto | API design — REST conventions, error handling, pagination, versioning |
-| **incident** | auto | Incident response — triage, mitigation, root cause analysis, post-mortems |
-| **docs** | `/docs` | Documentation — ADRs, runbooks, API docs, READMEs, doc review |
-| **dependency-update** | auto | Dependency updates — audit, risk assessment, security patches, update plans |
-| **deploy** | auto | Deployment — strategies, pre/post checks, rollback procedures |
-| **estimate** | `/estimate` | Work estimation — task breakdown, complexity, dependencies, risk flags |
-| **onboard** | auto | Project onboarding — codebase overview, key files, architecture, workflows |
-| **ci-cd** | auto | CI/CD pipelines — stages, caching, secrets, pipeline optimization |
-| **database-design** | auto | Database design — schema modeling, indexing, migrations, query optimization |
-| **accessibility** | auto | Accessibility audit — WCAG 2.1, keyboard nav, screen readers, contrast |
-| **i18n** | auto | Internationalization — string extraction, plurals, RTL, locale formatting |
-| **monitoring** | auto | Monitoring & alerting — golden signals, SLOs, dashboards, alert design |
-| **caching** | auto | Caching strategies — placement, invalidation, stampede prevention, TTL |
-| **logging** | auto | Structured logging — levels, correlation IDs, aggregation, sensitive data |
-| **error-handling** | auto | Error handling — retry logic, circuit breakers, graceful degradation |
-| **config-management** | auto | Configuration — env vars, feature flags, secrets, validation |
-| **containerize** | auto | Containerization — Dockerfiles, multi-stage builds, Compose, security |
+| **debug-latency** | auto | Latency diagnosis — full request path tracing |
+| **qa** | `/qa` | QA & user testing — session guides, checklists, metrics |
 
-**auto** = Claude invokes automatically when relevant. **`/command`** = invoke manually.
+### Engineering Practices
+
+| Skill | Invoke | Description |
+|-------|--------|-------------|
+| **refactor** | auto | Safe refactoring — code smells, transformations, behavior preservation |
+| **migrate** | auto | Migration planning — database, API, dependency, platform |
+| **security-audit** | auto | Security audit — OWASP Top 10, auth, input validation, secrets |
+| **api-design** | auto | API design — REST conventions, errors, pagination, versioning |
+| **api-integration** | auto | Third-party APIs — client design, auth, webhooks, rate limits |
+| **incident** | auto | Incident response — triage, mitigation, post-mortems |
+| **docs** | `/docs` | Documentation — ADRs, runbooks, API docs, review |
+| **dependency-update** | auto | Dependency updates — audit, risk assessment, security patches |
+| **deploy** | auto | Deployment — strategies, pre/post checks, rollback |
+| **estimate** | `/estimate` | Work estimation — task breakdown, complexity, risk flags |
+| **onboard** | auto | Project onboarding — codebase overview, key files, workflows |
+| **pr-author** | auto | PR authoring — sizing, self-review, descriptions, stacking |
+
+### Infrastructure & Ops
+
+| Skill | Invoke | Description |
+|-------|--------|-------------|
+| **ci-cd** | auto | CI/CD pipelines — stages, caching, secrets, optimization |
+| **database-design** | auto | Database design — schema, indexing, migrations, EXPLAIN |
+| **containerize** | auto | Containerization — Dockerfiles, multi-stage builds, Compose |
+| **iac** | auto | Infrastructure as Code — Terraform, state, modules, drift |
+| **monitoring** | auto | Monitoring & alerting — golden signals, SLOs, dashboards |
+| **logging** | auto | Structured logging — levels, correlation IDs, aggregation |
+| **caching** | auto | Caching — placement, invalidation, stampede prevention |
+| **error-handling** | auto | Error handling — retry, circuit breakers, degradation |
+| **config-management** | auto | Configuration — env vars, feature flags, secrets, validation |
+
+### Architecture & Data
+
+| Skill | Invoke | Description |
+|-------|--------|-------------|
+| **data-modeling** | auto | Domain modeling — entities, relationships, aggregates, state machines |
+| **schema-evolution** | auto | Schema evolution — expand-contract, compatibility, coordination |
+| **async-patterns** | auto | Async workflows — queues, pub/sub, events, eventual consistency |
+| **state-management** | auto | Client state — server state, URL state, derived state |
+| **data-pipeline** | auto | Data pipelines — ETL/ELT, idempotency, backfill, quality checks |
+
+### Reliability & Operations
+
+| Skill | Invoke | Description |
+|-------|--------|-------------|
+| **rollback** | auto | Rollback — code, database, config, feature flags |
+| **load-testing** | auto | Load testing — targets, realistic scenarios, bottleneck analysis |
+| **feature-flag-ops** | auto | Feature flags — progressive rollout, kill switches, cleanup |
+| **observability-debug** | auto | Production debugging — metrics + logs + traces correlation |
+| **git-recovery** | auto | Git recovery — force-push, broken rebase, lost commits |
+| **tech-debt** | auto | Tech debt — inventory, prioritize, business case, paydown |
+
+### Cross-Cutting
+
+| Skill | Invoke | Description |
+|-------|--------|-------------|
+| **accessibility** | auto | Accessibility — WCAG 2.1, keyboard nav, screen readers |
+| **i18n** | auto | Internationalization — string extraction, plurals, RTL, locales |
+
+**auto** = Claude invokes automatically when relevant. **`/command`** = user invokes manually.
 
 ## Installation
 
-### Option 1: Copy Individual Skills
-
-Copy the skills you want into your project:
+### Copy Into Your Project
 
 ```bash
-# Copy a single skill
-cp -r skills/review/ your-project/.claude/skills/review/
-
 # Copy all skills
 cp -r skills/ your-project/.claude/skills/
+
+# Or copy individual skills
+cp -r skills/review/ your-project/.claude/skills/review/
 ```
 
-### Option 2: Clone and Symlink
+### Personal Skills (All Projects)
+
+```bash
+# Install for all your projects
+cp -r skills/* ~/.claude/skills/
+```
+
+### Clone and Symlink
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/agent-skills.git ~/.agent-skills
 
-# Symlink into your project
+# Per-project symlink
 ln -s ~/.agent-skills/skills/ your-project/.claude/skills
 ```
 
 ## Customization
 
-These skills are intentionally generic. To customize for your project:
+These skills are intentionally generic. Customize for your project:
 
-1. **Edit the skill file** — Add project-specific conventions, tools, or patterns
-2. **Add reference files** — Create a `reference/` subdirectory in any skill for additional context
-3. **Adjust frontmatter** — Change `user-invocable`, `disable-model-invocation`, or `trigger` settings
+1. **Edit the skill** — Add project-specific conventions, tools, or patterns
+2. **Add reference files** — Create a `reference/` subdirectory for additional context (progressive disclosure — only loaded when needed)
+3. **Adjust frontmatter** — Control invocation behavior
 
-### Frontmatter Options
+### Frontmatter Reference
 
 ```yaml
 ---
-name: skill-name              # Unique identifier
-description: What it does      # Used by Claude to decide when to invoke
-user-invocable: true           # Can be called with /skill-name (default: depends)
-disable-model-invocation: true # Only manual invocation, never auto (default: false)
+name: skill-name                    # Lowercase, hyphens, max 64 chars
+description: What it does and when  # Max 1024 chars, third person
+user-invocable: true                # Show in /command menu (default: true)
+disable-model-invocation: true      # Only manual invocation (default: false)
+allowed-tools: Read, Grep, Glob     # Restrict tool access when active
+context: fork                       # Run in isolated subagent
+argument-hint: "[issue-number]"     # Hint shown during autocomplete
 ---
 ```
+
+### Skill Structure
+
+```
+my-skill/
+├── SKILL.md              # Main instructions (required, keep under 500 lines)
+├── reference/
+│   ├── patterns.md       # Detailed reference (loaded on demand)
+│   └── examples.md       # Examples (loaded on demand)
+└── scripts/
+    └── validate.sh       # Utility scripts (executed, not loaded into context)
+```
+
+## Authoring Guidelines
+
+Following the [official best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices):
+
+- **Be concise** — Claude is already smart. Only add context it doesn't already have.
+- **Be opinionated** — Take a stance. Generic advice is useless.
+- **Be structured** — Checklists, tables, templates. Claude follows structure well.
+- **Include output formats** — Tell Claude exactly how to format its response.
+- **Write descriptions in third person** — "Designs..." not "I help you design..."
+- **Include "Use when..."** — Help Claude know when to invoke the skill.
+- **Keep SKILL.md under 500 lines** — Split into reference files for detailed content.
+- **One level of references** — Link from SKILL.md to reference files, not deeper.
+- **Test with real tasks** — Use the skill in a real project before sharing.
 
 ## Contributing
 
 1. Fork the repo
 2. Add or improve a skill in `skills/`
-3. Open a PR with a clear description of what the skill does and why it's useful
-
-### Skill Authoring Guidelines
-
-- **Be opinionated** — Generic advice is useless. Take a stance.
-- **Be structured** — Use checklists, tables, templates. Claude follows structure well.
-- **Be concise** — Every line should earn its place. Remove fluff.
-- **Include output formats** — Tell Claude exactly how to format its response.
-- **Test it** — Use the skill in a real project before submitting.
+3. Follow the authoring guidelines above
+4. Open a PR with what the skill does and why it's useful
 
 ## License
 
