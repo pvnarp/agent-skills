@@ -2,11 +2,15 @@
 
 A collection of 49 reusable [Claude Code](https://claude.ai/claude-code) skills for software engineering workflows. Drop them into any project's `.claude/skills/` directory and get structured, opinionated guidance for the full engineering lifecycle.
 
+Covers architecture, code review, debugging, testing, security, deployment, CI/CD, database design, observability, and more — everything a development team needs, packaged as ready-to-use AI agent skills.
+
 Built to the [Agent Skills](https://agentskills.io) open standard. Compatible with Claude Code, Claude API, Claude Agent SDK, and claude.ai.
 
 ## What Are Skills?
 
-Skills are markdown files that give Claude domain-specific expertise for your project. Claude loads skill metadata at startup and reads full instructions on demand — only the relevant skill enters the context window. You can invoke skills manually (`/review`, `/scope-check`) or let Claude use them automatically when relevant.
+Skills are markdown files that give Claude domain-specific expertise for your project. They work like reusable prompt templates with structured instructions — Claude loads skill metadata at startup and reads full instructions on demand, so only the relevant skill enters the context window.
+
+You can invoke skills manually (`/review`, `/scope-check`) or let Claude use them automatically when relevant. Skills work in the CLI, IDE extensions, the API, and claude.ai.
 
 For the full spec, see [Agent Skills Overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) and [Best Practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices).
 
@@ -171,11 +175,8 @@ Following the [official best practices](https://platform.claude.com/docs/en/agen
 
 ## Contributing
 
-1. Fork the repo
-2. Add or improve a skill in `skills/`
-3. Follow the authoring guidelines above
-4. Open a PR with what the skill does and why it's useful
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on adding new skills or improving existing ones.
 
 ## License
 
-MIT
+[MIT](LICENSE)
