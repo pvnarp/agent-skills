@@ -1,6 +1,6 @@
 ---
 name: rollback
-description: Executes safe rollbacks across code, database, config, and feature flags. Provides decision framework for roll-back vs fix-forward, execution playbooks, and verification steps. Use during incidents or when a deployment needs to be reversed.
+description: Executes safe rollbacks across code, database, config, and feature flags. Provides decision framework for roll-back vs fix-forward, execution playbooks, and verification steps. Use when a deployment needs to be reversed or when deciding between rollback and fix-forward.
 ---
 
 # Rollback

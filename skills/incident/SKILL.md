@@ -1,6 +1,6 @@
 ---
 name: incident
-description: Guides incident response and post-mortem analysis. Covers triage, mitigation, root cause analysis, and prevention. Use during active incidents or when writing post-mortems.
+description: Guides incident response and post-mortem analysis. Covers triage, mitigation, root cause analysis, and prevention. Use when responding to active incidents, writing post-mortems, or improving incident processes.
 ---
 
 # Incident Response
