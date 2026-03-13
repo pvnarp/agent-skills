@@ -25,7 +25,7 @@ For each major technology choice:
 
 Before adding any dependency, answer:
 
-1. **Does it solve a real problem?** Not "might be useful someday" — is it needed NOW?
+1. **Does it solve a real problem?** Not "might be useful someday" - is it needed NOW?
 2. **What's the cost?** Bundle size, build time, learning curve, transitive dependencies.
 3. **Is it maintained?** Last release date, open issues, bus factor.
 4. **Can we remove it later?** How deeply does it integrate? Is there an escape hatch?

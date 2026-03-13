@@ -41,7 +41,7 @@ COPY . .                      # 3. Source code (changes every commit)
 RUN npm run build             # 4. Build (runs only if source changed)
 ```
 
-**Rule:** Put things that change less often earlier. Docker caches layers — changing a layer invalidates all subsequent layers.
+**Rule:** Put things that change less often earlier. Docker caches layers - changing a layer invalidates all subsequent layers.
 
 ### Image Size Optimization
 
@@ -190,7 +190,7 @@ Never run as root in production. Most base images default to root.
 ```dockerfile
 FROM node:20.11.1-alpine3.19   # Pin exact versions
 ```
-Not just `node:20` — pin the patch version AND the OS version for reproducibility.
+Not just `node:20` - pin the patch version AND the OS version for reproducibility.
 
 ### No Secrets in Images
 ```dockerfile

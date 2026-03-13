@@ -11,7 +11,7 @@ description: Designs database schemas, reviews queries, plans migrations, and op
 2. **Normalize first, denormalize for performance.** Start with 3NF. Add denormalization only when you have measured performance problems.
 3. **Every table gets an `id`, `created_at`, `updated_at`.** No exceptions. You'll need them.
 4. **Use constraints.** NOT NULL, UNIQUE, FOREIGN KEY, CHECK. The database is your last line of defense.
-5. **Name things clearly.** `user_id` not `uid`. `created_at` not `ts`. Plural table names (`users`, `orders`) or singular (`user`, `order`) — pick one, be consistent.
+5. **Name things clearly.** `user_id` not `uid`. `created_at` not `ts`. Plural table names (`users`, `orders`) or singular (`user`, `order`) - pick one, be consistent.
 
 ## Table Design Template
 
@@ -42,10 +42,10 @@ CREATE INDEX idx_table_status ON table_name(status) WHERE status = 'active';
 - Foreign key columns (almost always)
 
 ### When NOT to Add an Index
-- Small tables (< 1K rows) — full scan is faster
-- Columns with low cardinality (boolean, status with 3 values) — unless using partial index
-- Tables with heavy write load — every index slows writes
-- "Just in case" — indexes have real storage and write costs
+- Small tables (< 1K rows) - full scan is faster
+- Columns with low cardinality (boolean, status with 3 values) - unless using partial index
+- Tables with heavy write load - every index slows writes
+- "Just in case" - indexes have real storage and write costs
 
 ### Index Types
 

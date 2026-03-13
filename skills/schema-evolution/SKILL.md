@@ -5,7 +5,7 @@ description: Manages backward and forward-compatible schema changes across APIs,
 
 # Schema Evolution
 
-Every schema change is a coordination problem. The question isn't "how do I change this schema?" — it's "how do I change it without breaking anything that reads or writes it?"
+Every schema change is a coordination problem. The question isn't "how do I change this schema?" - it's "how do I change it without breaking anything that reads or writes it?"
 
 ## The Core Problem
 
@@ -24,14 +24,14 @@ You can't update producer and consumer at the same instant. There's always a win
 The universal solution. Every breaking change becomes two non-breaking changes.
 
 ```
-Phase 1: EXPAND — add new, keep old
+Phase 1: EXPAND - add new, keep old
   { name: "Alice", full_name: "Alice", email: "a@b.com", phone: null }
   (Old consumers still work. New consumers can start using new fields.)
 
-Phase 2: MIGRATE — move consumers to new schema
+Phase 2: MIGRATE - move consumers to new schema
   (All consumers now read full_name instead of name)
 
-Phase 3: CONTRACT — remove old
+Phase 3: CONTRACT - remove old
   { full_name: "Alice", email: "a@b.com", phone: "555-0100" }
   (Old field removed. Only after ALL consumers have migrated.)
 ```
@@ -156,7 +156,7 @@ See `migrate` skill for physical migration mechanics. Schema evolution focuses o
 ### Protobuf / gRPC
 - **Safe:** Add fields, add enum values, add RPCs
 - **Unsafe:** Remove/rename fields, change field numbers, change types
-- Field numbers are permanent — never reuse a deleted field number
+- Field numbers are permanent - never reuse a deleted field number
 
 ## Coordination Checklist
 

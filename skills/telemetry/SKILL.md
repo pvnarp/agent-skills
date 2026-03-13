@@ -45,7 +45,7 @@ Add context at key moments so error reports tell a story:
 - Alert on symptoms, not causes (high error rate, not "disk at 80%")
 - Set meaningful thresholds based on actual baselines
 - Include runbook links in alerts
-- Avoid alert fatigue — every alert should require action
+- Avoid alert fatigue - every alert should require action
 
 ## Logging
 
@@ -61,7 +61,7 @@ Add context at key moments so error reports tell a story:
 - Structured logging (JSON) in production for parseability
 - Include correlation IDs for request tracing
 - Never log secrets, PII, or full request bodies with sensitive data
-- Keep log volume manageable — noisy logs get ignored
+- Keep log volume manageable - noisy logs get ignored
 
 ## Analytics Events
 

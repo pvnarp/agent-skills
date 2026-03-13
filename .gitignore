@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Environment
+.env
+.env.*
+
+# Node (if tooling is added later)
+node_modules/
+package-lock.json
+
+# Python (if tooling is added later)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temp
+*.tmp
+*.log

@@ -10,7 +10,7 @@ REPO="${1:?Usage: ./setup-repo.sh owner/repo-name}"
 
 echo "Setting repo description and homepage..."
 gh repo edit "$REPO" \
-  --description "49 reusable skills for Claude Code — architecture, code review, testing, security, deployment, and more" \
+  --description "49 reusable skills for Claude Code - architecture, code review, testing, security, deployment, and more" \
   --homepage "https://agentskills.io"
 
 echo "Adding topics..."

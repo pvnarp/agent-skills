@@ -42,7 +42,7 @@ Document what you do and when. Timestamps matter.
 
 ## Post-Mortem Template
 
-Write within 48 hours while memory is fresh. Blameless — focus on systems, not people.
+Write within 48 hours while memory is fresh. Blameless - focus on systems, not people.
 
 ```
 # Incident: [Title]
@@ -55,12 +55,12 @@ Author: [who's writing this]
 [2-3 sentences: what happened, who was affected, how it was resolved]
 
 ## Timeline
-- HH:MM — [event]
-- HH:MM — [event]
-- HH:MM — [detection / alert fired]
-- HH:MM — [response began]
-- HH:MM — [mitigation applied]
-- HH:MM — [service restored]
+- HH:MM - [event]
+- HH:MM - [event]
+- HH:MM - [detection / alert fired]
+- HH:MM - [response began]
+- HH:MM - [mitigation applied]
+- HH:MM - [service restored]
 
 ## Root Cause
 [What actually broke and why. Be specific.]

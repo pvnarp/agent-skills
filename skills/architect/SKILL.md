@@ -40,9 +40,9 @@ Document how the system handles concurrent operations:
 ## Key Principles
 
 1. **Single source of truth** for each piece of state. Never duplicate authoritative data.
-2. **Separation of concerns** — each module has one job. UI doesn't contain business logic. Data layer doesn't know about presentation.
-3. **Dependency direction** — dependencies point inward (UI → Business Logic → Data). Never the reverse.
-4. **Explicit boundaries** — module interfaces are well-defined. Internal implementation is hidden.
+2. **Separation of concerns** - each module has one job. UI doesn't contain business logic. Data layer doesn't know about presentation.
+3. **Dependency direction** - dependencies point inward (UI → Business Logic → Data). Never the reverse.
+4. **Explicit boundaries** - module interfaces are well-defined. Internal implementation is hidden.
 
 ## Anti-Patterns to Reject
 
@@ -60,8 +60,8 @@ When proposing architectural changes:
 DECISION: [what]
 CONTEXT: [why this is needed]
 OPTIONS CONSIDERED:
-  1. [option] — pros / cons
-  2. [option] — pros / cons
+  1. [option] - pros / cons
+  2. [option] - pros / cons
 CHOSEN: [which and why]
 TRADE-OFFS: [what we give up]
 REVERSIBILITY: [easy / moderate / hard to change later]

@@ -1,6 +1,6 @@
 ---
 name: async-patterns
-description: Designs asynchronous workflows — message queues, event-driven architecture, pub/sub, background jobs, webhooks, and eventual consistency. Use when building systems that process work asynchronously, communicate via events, or need to decouple producers from consumers.
+description: Designs asynchronous workflows - message queues, event-driven architecture, pub/sub, background jobs, webhooks, and eventual consistency. Use when building systems that process work asynchronously, communicate via events, or need to decouple producers from consumers.
 ---
 
 # Async Patterns
@@ -64,7 +64,7 @@ Order service publishes: { event: "order.placed", order_id: "123", amount: 5000 
 ```
 
 **Key decisions:**
-- Subscribers are independent — one failing doesn't block others
+- Subscribers are independent - one failing doesn't block others
 - Message ordering: guaranteed per partition/key? Or unordered?
 - Subscriber lag: what happens when a consumer falls behind?
 
@@ -120,7 +120,7 @@ Store events (facts that happened), not current state. Rebuild state by replayin
 - Every message has a `type` and `version` (for evolution)
 - Include `correlation_id` for tracing through async flows
 - Include `timestamp` for ordering and debugging
-- `data` contains the payload — keep it self-contained
+- `data` contains the payload - keep it self-contained
 
 ### Idempotency
 

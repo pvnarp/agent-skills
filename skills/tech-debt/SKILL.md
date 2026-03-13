@@ -5,7 +5,7 @@ description: Identifies, categorizes, prioritizes, and plans paydown of technica
 
 # Technical Debt Management
 
-Tech debt is borrowed time. Like financial debt, it's not inherently bad — but you need to track it, pay interest on it, and have a paydown plan.
+Tech debt is borrowed time. Like financial debt, it's not inherently bad - but you need to track it, pay interest on it, and have a paydown plan.
 
 ## What IS Tech Debt (And What Isn't)
 
@@ -31,8 +31,8 @@ Scan the codebase and catalog debt. Be specific.
 ITEM: [specific description]
 LOCATION: [files, modules, or systems affected]
 TYPE: [code / architecture / dependency / testing / infrastructure]
-IMPACT: [what it costs you TODAY — developer time, bugs, fragility, onboarding difficulty]
-RISK: [what happens if you DON'T fix it — data loss, security, scaling failure]
+IMPACT: [what it costs you TODAY - developer time, bugs, fragility, onboarding difficulty]
+RISK: [what happens if you DON'T fix it - data loss, security, scaling failure]
 EFFORT: [S / M / L / XL]
 URGENCY: [blocking / degrading / annoying / dormant]
 ```
@@ -91,9 +91,9 @@ Engineers say: "We need to refactor." Business hears: "We want to stop shipping 
 
 | Tech Talk | Business Talk |
 |-----------|---------------|
-| "The auth module needs refactoring" | "Every security fix takes 3x longer because auth is tangled — next breach response will be slow" |
+| "The auth module needs refactoring" | "Every security fix takes 3x longer because auth is tangled - next breach response will be slow" |
 | "We should upgrade the ORM" | "Our current version has 4 known CVEs. Upgrading unblocks 2 feature requests." |
-| "Tests are missing for payments" | "We can't safely change payment flow — last time an untested change caused $X in failed transactions" |
+| "Tests are missing for payments" | "We can't safely change payment flow - last time an untested change caused $X in failed transactions" |
 | "The build is too slow" | "Engineers wait 25 min per build. That's X hours/week of lost productivity across the team." |
 
 ### The Paydown Pitch

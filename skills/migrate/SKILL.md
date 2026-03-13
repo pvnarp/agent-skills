@@ -68,7 +68,7 @@ Migrations are the most dangerous routine operation in software. Plan carefully,
 ### System / Platform Migration
 ```
 1. Run old and new in parallel (shadow mode)
-2. Compare outputs — they must match
+2. Compare outputs - they must match
 3. Gradually shift traffic (1% → 10% → 50% → 100%)
 4. Monitor error rates, latency, and correctness at each step
 5. Keep old system running for quick rollback
@@ -95,8 +95,8 @@ RISK: [low / medium / high]
 ESTIMATED DOWNTIME: [none / Xmin / Xhour]
 ROLLBACK PLAN: [how to undo]
 STEPS:
-  1. [step] — [verification]
-  2. [step] — [verification]
+  1. [step] - [verification]
+  2. [step] - [verification]
   ...
 POST-MIGRATION:
   - [verification check]

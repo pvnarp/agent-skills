@@ -1,6 +1,6 @@
 ---
 name: git-recovery
-description: Recovers from git disasters — force-pushed over work, broken rebase, detached HEAD, lost commits, bad merges, and accidentally deleted branches. Use when git state is broken and you need to recover work without making things worse.
+description: Recovers from git disasters - force-pushed over work, broken rebase, detached HEAD, lost commits, bad merges, and accidentally deleted branches. Use when git state is broken and you need to recover work without making things worse.
 ---
 
 # Git Recovery

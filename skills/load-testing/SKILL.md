@@ -31,7 +31,7 @@ DURATION: [how long to sustain]
 ```
 
 **Where do targets come from?**
-- Current production traffic (baseline) — check your monitoring
+- Current production traffic (baseline) - check your monitoring
 - Growth projections (2x, 5x, 10x current traffic)
 - Specific events (launch, Black Friday, viral marketing campaign)
 - SLO commitments (99.9% = 8.7h downtime/year)
@@ -175,10 +175,10 @@ Is error rate increasing with load?
 | Max RPS achieved | 500 | 420 | FAIL |
 
 ### Bottlenecks Identified
-1. [Bottleneck] — [evidence] — [recommended fix]
+1. [Bottleneck] - [evidence] - [recommended fix]
 
 ### Recommendations
-1. [Action] — [expected improvement]
+1. [Action] - [expected improvement]
 
 ### Next Steps
 - [ ] Fix identified bottlenecks

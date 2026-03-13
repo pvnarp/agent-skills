@@ -12,7 +12,7 @@ Read this reference when reviewing code in a specific language to catch common l
 | `this` binding | Arrow functions vs regular functions in callbacks and class methods |
 | Bundle size | New dependency adds how much to the client bundle? |
 | TypeScript `any` | Escape hatch that disables type checking. Flag and ask for proper types |
-| Optional chaining abuse | `a?.b?.c?.d` may mask bugs — if `b` should always exist, don't use `?.` |
+| Optional chaining abuse | `a?.b?.c?.d` may mask bugs - if `b` should always exist, don't use `?.` |
 
 ## Python
 

@@ -72,7 +72,7 @@ PACKAGE: [name@version]
 SEVERITY: [critical / high / medium / low]
 AFFECTED: [which code paths use this dependency]
 FIX: [update to version X]
-BREAKING: [yes/no — if yes, what changes]
+BREAKING: [yes/no - if yes, what changes]
 ```
 
 Priority:
@@ -91,15 +91,15 @@ Priority:
 
 ```
 OUTDATED DEPENDENCIES:
-  [package] — [current] → [latest] — [type: patch/minor/major] — [risk]
+  [package] - [current] → [latest] - [type: patch/minor/major] - [risk]
 
 SECURITY ISSUES:
-  [package] — [severity] — [CVE] — [fix version]
+  [package] - [severity] - [CVE] - [fix version]
 
 RECOMMENDED UPDATE ORDER:
-  1. [package] — [reason for priority]
-  2. [package] — [reason]
+  1. [package] - [reason for priority]
+  2. [package] - [reason]
 
 BREAKING CHANGES TO ADDRESS:
-  [package] — [what changes] — [files affected]
+  [package] - [what changes] - [files affected]
 ```

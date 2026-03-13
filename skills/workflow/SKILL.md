@@ -10,7 +10,7 @@ Main is always deployable. No exceptions.
 ## Branching Strategy (GitHub Flow)
 
 ```
-main (protected — always deployable)
+main (protected - always deployable)
   ├── feature/user-auth
   ├── feature/search-api
   ├── fix/login-timeout

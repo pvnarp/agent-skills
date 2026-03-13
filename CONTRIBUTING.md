@@ -12,23 +12,23 @@ Thanks for wanting to improve these skills. Here's how.
    description: Third-person description of what it does. Use when [trigger conditions].
    ---
    ```
-3. Write the body — opinionated, structured, under 500 lines
+3. Write the body - opinionated, structured, under 500 lines
 4. If the skill needs detailed reference material, add a `reference/` subdirectory
 5. Open a PR explaining what the skill does and when it's useful
 
 ## Improving an Existing Skill
 
-The best improvements come from using a skill on a real project and noticing where it falls short. If a skill gave you bad advice, was missing a critical check, or could be more actionable — fix it and PR it.
+The best improvements come from using a skill on a real project and noticing where it falls short. If a skill gave you bad advice, was missing a critical check, or could be more actionable - fix it and PR it.
 
 ## Skill Quality Bar
 
 Every skill in this collection should be:
 
-- **Opinionated** — Takes a clear stance. "It depends" is not helpful.
-- **Structured** — Uses checklists, tables, templates, and output formats that Claude can follow precisely.
-- **Actionable** — Tells Claude what to do, not just what to think about.
-- **Concise** — Only includes context Claude doesn't already have. Claude is smart — don't over-explain basics.
-- **Tested** — Used on at least one real project before submitting.
+- **Opinionated** - Takes a clear stance. "It depends" is not helpful.
+- **Structured** - Uses checklists, tables, templates, and output formats that Claude can follow precisely.
+- **Actionable** - Tells Claude what to do, not just what to think about.
+- **Concise** - Only includes context Claude doesn't already have. Claude is smart - don't over-explain basics.
+- **Tested** - Used on at least one real project before submitting.
 
 ## What Makes a Good Skill
 

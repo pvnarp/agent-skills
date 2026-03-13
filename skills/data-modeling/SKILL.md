@@ -5,7 +5,7 @@ description: Designs domain models, entity relationships, and data shapes before
 
 # Data Modeling
 
-Model the domain, not the UI, not the database, not the API. The domain model is upstream of everything — get it wrong and every layer inherits the mistake.
+Model the domain, not the UI, not the database, not the API. The domain model is upstream of everything - get it wrong and every layer inherits the mistake.
 
 ## Step 1: Identify Entities
 
@@ -153,7 +153,7 @@ Invalid Transitions (reject):
 [state diagram if applicable]
 
 ### Access Patterns
-1. [Pattern] — [how it's served]
+1. [Pattern] - [how it's served]
 
 ### Invariants
 - [Business rule that must always be true]

@@ -14,9 +14,9 @@ Documentation has one purpose: help someone do something they couldn't do withou
 ### Document
 - **Why** decisions were made (not just what was decided)
 - **How to** get started, deploy, troubleshoot
-- **Contracts** — API schemas, data formats, integration points
-- **Non-obvious behavior** — gotchas, workarounds, constraints
-- **Runbooks** — step-by-step for recurring operational tasks
+- **Contracts** - API schemas, data formats, integration points
+- **Non-obvious behavior** - gotchas, workarounds, constraints
+- **Runbooks** - step-by-step for recurring operational tasks
 
 ### Don't Document
 - What the code already says (no `// increment counter` for `counter++`)
@@ -43,14 +43,14 @@ Accepted | Deprecated | Superseded by ADR-XXX
 [What are the positive and negative outcomes?]
 ```
 
-Keep ADRs in `docs/adr/` or `decisions/`. Number sequentially. Never delete — mark deprecated.
+Keep ADRs in `docs/adr/` or `decisions/`. Number sequentially. Never delete - mark deprecated.
 
 ### Runbook
 ```markdown
 # [Operation Name]
 
 ## When to Use
-[Trigger condition — when would someone need this?]
+[Trigger condition - when would someone need this?]
 
 ## Prerequisites
 - [Access, tools, permissions needed]
@@ -71,7 +71,7 @@ Keep ADRs in `docs/adr/` or `decisions/`. Number sequentially. Never delete — 
 ### API Documentation
 - Auto-generate from code/schemas where possible (OpenAPI, GraphQL introspection)
 - Document: endpoints, auth, request/response examples, error codes, rate limits
-- Include **runnable examples** — curl commands, not just schema definitions
+- Include **runnable examples** - curl commands, not just schema definitions
 - Keep in sync with code (CI check if possible)
 
 ### README
@@ -86,8 +86,8 @@ That's it. Don't put architecture, API docs, or tutorials in the README.
 
 ## Documentation Review Checklist
 
-- [ ] Accurate — matches current behavior
-- [ ] Actionable — reader can follow steps and succeed
-- [ ] Findable — in an expected location with a clear name
-- [ ] Minimal — no unnecessary sections or boilerplate
-- [ ] Maintained — has an owner, reviewed when code changes
+- [ ] Accurate - matches current behavior
+- [ ] Actionable - reader can follow steps and succeed
+- [ ] Findable - in an expected location with a clear name
+- [ ] Minimal - no unnecessary sections or boilerplate
+- [ ] Maintained - has an owner, reviewed when code changes

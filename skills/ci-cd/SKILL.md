@@ -22,7 +22,7 @@ A pipeline has one job: prove the code is safe to ship, then ship it. Every step
 ```
 
 ### 1. Lint & Format
-- Run linter and formatter check (not fix — fail if code isn't formatted)
+- Run linter and formatter check (not fix - fail if code isn't formatted)
 - Static analysis / type checking
 - **Fast.** Should complete in under 30 seconds.
 
@@ -33,8 +33,8 @@ A pipeline has one job: prove the code is safe to ship, then ship it. Every step
 
 ### 3. Test
 - Unit tests (fast, no external deps)
-- Integration tests (database, APIs — may need service containers)
-- E2E tests (if applicable — run in parallel where possible)
+- Integration tests (database, APIs - may need service containers)
+- E2E tests (if applicable - run in parallel where possible)
 - **Test against the built artifact**, not a fresh build
 
 ### 4. Security Checks
@@ -69,7 +69,7 @@ A pipeline has one job: prove the code is safe to ship, then ship it. Every step
 
 ### Caching
 ```yaml
-# Cache pattern — adapt to your CI platform
+# Cache pattern - adapt to your CI platform
 cache:
   key: ${{ hashFiles('**/lock-file') }}
   paths:

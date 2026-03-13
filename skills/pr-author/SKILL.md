@@ -1,6 +1,6 @@
 ---
 name: pr-author
-description: Prepares code for review — PR sizing, self-review, description writing, stacking PRs, and making reviewers' jobs easy. Use when preparing to open a pull request or when PRs are getting slow reviews.
+description: Prepares code for review - PR sizing, self-review, description writing, stacking PRs, and making reviewers' jobs easy. Use when preparing to open a pull request or when PRs are getting slow reviews.
 ---
 
 # PR Authoring
@@ -36,9 +36,9 @@ PR 3: User deletion (model + API + UI)
 
 **By risk:**
 ```
-PR 1: Safe refactoring (rename, extract, restructure) — easy to review
-PR 2: New logic (business rules, algorithms) — needs careful review
-PR 3: Integration changes (API calls, config) — needs testing verification
+PR 1: Safe refactoring (rename, extract, restructure) - easy to review
+PR 2: New logic (business rules, algorithms) - needs careful review
+PR 3: Integration changes (API calls, config) - needs testing verification
 ```
 
 ### Stacking PRs
@@ -60,7 +60,7 @@ Before requesting review, review your own diff:
 - [ ] Open the diff in GitHub/GitLab and read every line
 - [ ] Does each change make sense without your mental context?
 - [ ] Any leftover debug code? (console.log, print, TODO, commented-out code)
-- [ ] Any unrelated changes? (formatting, imports, whitespace — split into separate PR)
+- [ ] Any unrelated changes? (formatting, imports, whitespace - split into separate PR)
 - [ ] Tests cover the new/changed behavior?
 - [ ] No secrets, credentials, or personal data in the diff?
 
@@ -77,7 +77,7 @@ Before requesting review, review your own diff:
 [1-2 sentences: what this PR does]
 
 ## Why
-[1-2 sentences: why this change is needed — link to issue/ticket]
+[1-2 sentences: why this change is needed - link to issue/ticket]
 
 ## How
 [Key implementation decisions, especially non-obvious ones]
@@ -133,7 +133,7 @@ For complex changes, add PR comments on your own diff explaining non-obvious dec
 
 ### Rules
 - Respond to every comment (even if just a thumbs up)
-- Don't resolve other people's comments — let the reviewer resolve
+- Don't resolve other people's comments - let the reviewer resolve
 - Push fixes as new commits (not force-push) so reviewer can see the delta
 - Squash at merge time, not during review
 

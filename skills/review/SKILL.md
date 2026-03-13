@@ -9,12 +9,12 @@ Review every changed file. Focus on what matters: bugs, security holes, performa
 
 ## Review Order
 
-1. **Understand intent** — Read the PR description / commit message first. What problem is being solved?
-2. **Architecture** — Do the structural changes make sense? Right files, right layers, right abstractions?
-3. **Correctness** — Does the code do what it claims? Edge cases? Error handling?
-4. **Security** — Any new attack surface? Input validation? Auth checks?
-5. **Performance** — Any hot-path regressions? Unnecessary allocations, queries, or I/O?
-6. **Readability** — Will the next person understand this in 6 months?
+1. **Understand intent** - Read the PR description / commit message first. What problem is being solved?
+2. **Architecture** - Do the structural changes make sense? Right files, right layers, right abstractions?
+3. **Correctness** - Does the code do what it claims? Edge cases? Error handling?
+4. **Security** - Any new attack surface? Input validation? Auth checks?
+5. **Performance** - Any hot-path regressions? Unnecessary allocations, queries, or I/O?
+6. **Readability** - Will the next person understand this in 6 months?
 
 ## Correctness
 
@@ -50,7 +50,7 @@ Review every changed file. Focus on what matters: bugs, security holes, performa
 
 ## What NOT to Flag
 
-- Style preferences not established in the project — defer to linter/formatter.
+- Style preferences not established in the project - defer to linter/formatter.
 - Missing docs on self-documenting code.
 - "I would have done it differently" when the approach is valid.
 - Patterns that add complexity without solving a current problem.
@@ -61,13 +61,13 @@ Group findings by severity. For each finding: file, line, what's wrong, concrete
 
 ```
 ### CRITICAL (must fix before merge)
-- `file.ts:42` — SQL injection via unsanitized `userId` param. Use parameterized query.
+- `file.ts:42` - SQL injection via unsanitized `userId` param. Use parameterized query.
 
 ### WARNING (should fix, potential issue)
-- `service.py:108` — N+1 query in loop. Prefetch related objects or batch the query.
+- `service.py:108` - N+1 query in loop. Prefetch related objects or batch the query.
 
 ### SUGGESTION (take or leave)
-- `handler.go:55` — `processItems` could return early on empty input to avoid unnecessary setup.
+- `handler.go:55` - `processItems` could return early on empty input to avoid unnecessary setup.
 ```
 
-**If everything looks good, say so.** A clean review is a valid outcome — don't invent issues to justify the review.
+**If everything looks good, say so.** A clean review is a valid outcome - don't invent issues to justify the review.

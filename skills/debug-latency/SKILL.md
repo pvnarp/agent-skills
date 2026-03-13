@@ -71,6 +71,6 @@ RENDER PATH:  [receive] → [parse] → [display]   | Est: Xms
 TOTAL: ~Xms
 
 FIXES (priority):
-1. [fix] — saves ~Xms
-2. [fix] — saves ~Xms
+1. [fix] - saves ~Xms
+2. [fix] - saves ~Xms
 ```

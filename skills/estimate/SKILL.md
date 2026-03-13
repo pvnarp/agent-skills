@@ -12,9 +12,9 @@ Estimates are communication tools, not promises. The goal is shared understandin
 ## Step 1: Break Down
 
 Decompose the work into tasks where each task is:
-- **Independently deliverable** — produces a testable result
-- **Small enough to reason about** — if you can't explain what it takes, it's too big
-- **Clear on "done"** — you know when it's finished
+- **Independently deliverable** - produces a testable result
+- **Small enough to reason about** - if you can't explain what it takes, it's too big
+- **Clear on "done"** - you know when it's finished
 
 ### Task Template
 ```
@@ -52,7 +52,7 @@ DONE WHEN: [specific, verifiable condition]
 [Task D] ─── depends on B + C ──→ blocked until both done
 ```
 
-Identify the **critical path** — the longest chain of dependent tasks. That's your minimum timeline.
+Identify the **critical path** - the longest chain of dependent tasks. That's your minimum timeline.
 
 ## Step 4: Flag What You Don't Know
 
@@ -74,15 +74,15 @@ EXCLUDED FROM ESTIMATE:
 ### Tasks
 | # | Task | Size | Depends On | Risk |
 |---|------|------|-----------|------|
-| 1 | [task] | S | — | — |
+| 1 | [task] | S | - | - |
 | 2 | [task] | M | 1 | [risk] |
-| 3 | [task] | L | — | [risk] |
+| 3 | [task] | L | - | [risk] |
 
 ### Critical Path
 [task 1] → [task 2] → [task 4]
 
 ### Risks
-- [risk] — [mitigation]
+- [risk] - [mitigation]
 
 ### Assumptions
 - [assumption that affects the estimate]

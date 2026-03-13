@@ -1,6 +1,6 @@
 ---
 name: iac
-description: Designs and reviews Infrastructure as Code — Terraform/Pulumi/CloudFormation patterns, state management, module design, change safety, and drift detection. Use when provisioning infrastructure, reviewing IaC changes, or debugging infrastructure issues.
+description: Designs and reviews Infrastructure as Code - Terraform/Pulumi/CloudFormation patterns, state management, module design, change safety, and drift detection. Use when provisioning infrastructure, reviewing IaC changes, or debugging infrastructure issues.
 ---
 
 # Infrastructure as Code
@@ -109,11 +109,11 @@ module "api_service" {
 ```
 
 ### Module Principles
-- **Inputs are explicit** — no hardcoded values inside modules
-- **Outputs expose what consumers need** — connection strings, IDs, ARNs
-- **Defaults are sensible** — dev-friendly defaults, override for prod
-- **Scope is clear** — a module does one thing (a service, a database, a VPC)
-- **Version your modules** — use git tags or registry versions
+- **Inputs are explicit** - no hardcoded values inside modules
+- **Outputs expose what consumers need** - connection strings, IDs, ARNs
+- **Defaults are sensible** - dev-friendly defaults, override for prod
+- **Scope is clear** - a module does one thing (a service, a database, a VPC)
+- **Version your modules** - use git tags or registry versions
 
 ## Change Safety
 
@@ -124,10 +124,10 @@ terraform plan -out=tfplan    # Always save the plan
 ```
 
 **In the plan output, check:**
-- `+ create` — new resources (usually safe)
-- `~ update in-place` — modify existing (review what's changing)
-- `-/+ destroy and recreate` — **DANGEROUS** — resource will be deleted and recreated
-- `- destroy` — **DANGEROUS** — resource will be deleted
+- `+ create` - new resources (usually safe)
+- `~ update in-place` - modify existing (review what's changing)
+- `-/+ destroy and recreate` - **DANGEROUS** - resource will be deleted and recreated
+- `- destroy` - **DANGEROUS** - resource will be deleted
 
 ### Dangerous Changes (Require Extra Review)
 
@@ -170,7 +170,7 @@ terraform plan    # Shows diff between code and reality
 ```
 
 If there's drift:
-1. **Don't just apply** — understand what changed and why
+1. **Don't just apply** - understand what changed and why
 2. **If manual change was correct**: update the code to match
 3. **If manual change was wrong**: apply to restore code's state
 4. **Prevent future drift**: enforce "no console changes" policy, use CI/CD for all changes
@@ -199,7 +199,7 @@ PR merged to main:
 
 ## Review Checklist
 
-- [ ] Plan reviewed — no unexpected destroys or recreates
+- [ ] Plan reviewed - no unexpected destroys or recreates
 - [ ] Secrets not hardcoded (using secret manager or env vars)
 - [ ] Critical resources have `prevent_destroy`
 - [ ] State is remote, encrypted, and locked

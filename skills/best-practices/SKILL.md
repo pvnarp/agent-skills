@@ -6,17 +6,17 @@ user-invocable: false
 
 # Best Practices
 
-These are principles, not rules. Apply judgment. The goal is code that is correct, maintainable, and simple — in that order.
+These are principles, not rules. Apply judgment. The goal is code that is correct, maintainable, and simple - in that order.
 
 ## Separation of Concerns
 
 Each module/class has one job. Common layer boundaries:
 
 ```
-Presentation  — HOW things look (UI, API responses, formatting)
-Business Logic — WHAT happens (rules, calculations, workflows)
-Data Access    — WHERE data lives (DB, APIs, files, cache)
-Infrastructure — HOW systems connect (config, logging, auth, messaging)
+Presentation  - HOW things look (UI, API responses, formatting)
+Business Logic - WHAT happens (rules, calculations, workflows)
+Data Access    - WHERE data lives (DB, APIs, files, cache)
+Infrastructure - HOW systems connect (config, logging, auth, messaging)
 ```
 
 **The dependency rule:** Dependencies point inward. Business logic never imports presentation or infrastructure. Data access doesn't know about UI. Inner layers define interfaces; outer layers implement them.
@@ -43,7 +43,7 @@ Handle errors at the level where you have enough context to do something useful.
 
 1. **Never swallow exceptions.** If you catch it, log it or propagate it. Silent failures are the worst bugs.
 2. **Distinguish recoverable from fatal.** Transient network error → retry. Corrupt data → crash with clear message.
-3. **Validate at boundaries, trust internally.** Don't re-validate inside every function — validate once at the system edge.
+3. **Validate at boundaries, trust internally.** Don't re-validate inside every function - validate once at the system edge.
 4. **Use typed errors** where the language supports it. Avoid stringly-typed error checking (`if err.message.includes("not found")`).
 5. **Error messages for two audiences**: users get actionable guidance, developers get diagnostic details (in logs).
 
@@ -80,12 +80,12 @@ For code that runs frequently (request handlers, event loops, inner loops):
 
 ## Code Quality Principles
 
-1. **Clarity over cleverness** — Code is read 10x more than written. Optimize for the reader.
-2. **YAGNI** — Don't build for hypothetical requirements. Build what's needed now.
-3. **Minimal surface area** — Expose only what consumers need. Keep internals private.
-4. **Fail fast** — Detect and report errors close to the source. Don't propagate bad state.
-5. **No magic** — Avoid implicit behavior, hidden side effects, action at a distance. Make code discoverable.
-6. **Delete aggressively** — Dead code, unused abstractions, stale comments — remove them. Version control remembers.
+1. **Clarity over cleverness** - Code is read 10x more than written. Optimize for the reader.
+2. **YAGNI** - Don't build for hypothetical requirements. Build what's needed now.
+3. **Minimal surface area** - Expose only what consumers need. Keep internals private.
+4. **Fail fast** - Detect and report errors close to the source. Don't propagate bad state.
+5. **No magic** - Avoid implicit behavior, hidden side effects, action at a distance. Make code discoverable.
+6. **Delete aggressively** - Dead code, unused abstractions, stale comments - remove them. Version control remembers.
 
 ## Naming
 

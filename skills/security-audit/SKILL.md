@@ -27,7 +27,7 @@ description: Performs security audits against OWASP Top 10 and common vulnerabil
 - [ ] All user input validated and sanitized server-side
 - [ ] SQL queries use parameterized statements (never string concatenation)
 - [ ] HTML output escaped to prevent XSS
-- [ ] File uploads validated (type, size, content — not just extension)
+- [ ] File uploads validated (type, size, content - not just extension)
 - [ ] URL redirects validated against allowlist (open redirect prevention)
 - [ ] JSON/XML parsing has depth/size limits (prevent DoS)
 - [ ] Command execution never includes user input (or uses strict allowlists)
@@ -68,11 +68,11 @@ description: Performs security audits against OWASP Top 10 and common vulnerabil
 ## Output
 
 ```
-[CRITICAL] — [finding] — [impact] — [fix]
-[HIGH]     — [finding] — [impact] — [fix]
-[MEDIUM]   — [finding] — [impact] — [fix]
-[LOW]      — [finding] — [impact] — [fix]
-[OK]       — [area checked] — looks good
+[CRITICAL] - [finding] - [impact] - [fix]
+[HIGH]     - [finding] - [impact] - [fix]
+[MEDIUM]   - [finding] - [impact] - [fix]
+[LOW]      - [finding] - [impact] - [fix]
+[OK]       - [area checked] - looks good
 ```
 
 End with: top 3 priorities, estimated effort for each fix.

@@ -21,22 +21,22 @@ Identify the most important files/directories:
 
 ```
 ENTRY POINTS:
-  [file] — [what starts here]
+  [file] - [what starts here]
 
 CONFIGURATION:
-  [file] — [what it configures]
+  [file] - [what it configures]
 
 CORE LOGIC:
-  [directory/file] — [what it does]
+  [directory/file] - [what it does]
 
 DATA LAYER:
-  [directory/file] — [storage, schemas, migrations]
+  [directory/file] - [storage, schemas, migrations]
 
 TESTS:
-  [directory] — [test structure]
+  [directory] - [test structure]
 
 BUILD / DEPLOY:
-  [file] — [how it builds/deploys]
+  [file] - [how it builds/deploys]
 ```
 
 ## Step 3: Architecture Snapshot
@@ -82,7 +82,7 @@ Things that aren't obvious from reading the code:
 ## Output Format
 
 ```
-# [Project Name] — Onboarding Guide
+# [Project Name] - Onboarding Guide
 
 ## What Is This
 [1-2 sentences]

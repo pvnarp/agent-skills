@@ -7,14 +7,14 @@ Read this when writing tests or reviewing test code. Contains patterns that make
 Every test follows the same shape:
 
 ```
-// Arrange — set up the preconditions
+// Arrange - set up the preconditions
 user = createTestUser(role: "admin")
 order = createTestOrder(user, items: 3)
 
-// Act — perform the action under test
+// Act - perform the action under test
 result = order.cancel(reason: "customer_request")
 
-// Assert — verify the outcome
+// Assert - verify the outcome
 assert result.status == "cancelled"
 assert result.refund_amount == order.total
 assert user.notifications.last.type == "order_cancelled"
@@ -66,7 +66,7 @@ test_cancel_order_with_zero_items_is_noop()
 | Time / clock | Data structures |
 | Random number generators | Business logic |
 
-**The Mock Boundary Rule**: Mock at the architectural boundary between your code and external systems. Don't mock within your own codebase — that couples tests to implementation.
+**The Mock Boundary Rule**: Mock at the architectural boundary between your code and external systems. Don't mock within your own codebase - that couples tests to implementation.
 
 ### Mock Anti-Patterns
 
@@ -87,10 +87,10 @@ result = orderService.createOrder(userId: 1, items)
 ### Builders over Fixtures
 
 ```
-// BAD: Shared fixture — changing it breaks unrelated tests
+// BAD: Shared fixture - changing it breaks unrelated tests
 test_user = load_fixture("users/admin.json")
 
-// GOOD: Builder with defaults — each test specifies only what matters
+// GOOD: Builder with defaults - each test specifies only what matters
 test_user = UserBuilder().with_role("admin").with_email("test@example.com").build()
 ```
 

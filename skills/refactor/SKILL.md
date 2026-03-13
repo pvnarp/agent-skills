@@ -5,7 +5,7 @@ description: Plans and executes safe code refactoring. Identifies code smells, p
 
 # Refactoring
 
-Refactoring changes structure, not behavior. If behavior changes, that's a feature or a bug fix — not a refactor.
+Refactoring changes structure, not behavior. If behavior changes, that's a feature or a bug fix - not a refactor.
 
 ## Before Starting
 
@@ -22,18 +22,18 @@ Refactoring changes structure, not behavior. If behavior changes, that's a featu
 | **Feature envy** | Method uses another class's data more than its own | Move method to where the data lives |
 | **Primitive obsession** | Passing 5 strings instead of a typed object | Introduce a domain type |
 | **Long parameter list** | Function takes 6+ parameters | Group into config/options object |
-| **Duplicated logic** | Same pattern in 3+ places | Extract shared function (NOT for 2 places — wait for the third) |
+| **Duplicated logic** | Same pattern in 3+ places | Extract shared function (NOT for 2 places - wait for the third) |
 | **Deep nesting** | 4+ levels of if/for/try | Early returns, extract helper, guard clauses |
 | **Dead code** | Unused functions, unreachable branches | Delete it. Git remembers. |
 | **Unclear naming** | Need to read the implementation to understand the name | Rename to reveal intent |
 
 ## Safe Refactoring Steps
 
-1. **Run tests** — green baseline
-2. **Make one small change** — rename, extract, move, inline
-3. **Run tests** — still green?
-4. **Commit** — small, atomic commit with clear message
-5. **Repeat** — next change
+1. **Run tests** - green baseline
+2. **Make one small change** - rename, extract, move, inline
+3. **Run tests** - still green?
+4. **Commit** - small, atomic commit with clear message
+5. **Repeat** - next change
 
 Never batch multiple refactoring steps into one commit. If something breaks, you need to know exactly which change caused it.
 

@@ -1,4 +1,4 @@
-# Design Patterns — When to Use (and When Not To)
+# Design Patterns - When to Use (and When Not To)
 
 Read this when evaluating whether a design pattern is appropriate for the current situation.
 
@@ -11,12 +11,12 @@ Read this when evaluating whether a design pattern is appropriate for the curren
 
 ### Observer / Event Emitter
 **Use when**: Multiple independent consumers need to react to the same event. Producers shouldn't know about consumers.
-**Example**: User signup triggers welcome email, analytics event, and CRM sync — independently.
+**Example**: User signup triggers welcome email, analytics event, and CRM sync - independently.
 **Don't use when**: There's only one consumer. A direct function call is simpler and more traceable.
 
 ### Repository Pattern
 **Use when**: You want to decouple business logic from data access and support testing with in-memory stores.
-**Example**: `UserRepository` with `findById`, `save`, `delete` — implementation could be Postgres, Mongo, or in-memory.
+**Example**: `UserRepository` with `findById`, `save`, `delete` - implementation could be Postgres, Mongo, or in-memory.
 **Don't use when**: Your ORM/framework already provides this abstraction. Don't wrap a wrapper.
 
 ### Factory Pattern
@@ -26,7 +26,7 @@ Read this when evaluating whether a design pattern is appropriate for the curren
 
 ### Circuit Breaker
 **Use when**: Calling an external service that may be slow or down. You want to fail fast instead of waiting.
-**Example**: Third-party payment API — after 5 failures in 30 seconds, stop trying for 60 seconds.
+**Example**: Third-party payment API - after 5 failures in 30 seconds, stop trying for 60 seconds.
 **Don't use when**: The external call is to your own services in the same cluster with reliable networking.
 
 ### Decorator / Middleware
@@ -59,10 +59,10 @@ Read this when evaluating whether a design pattern is appropriate for the curren
 
 ## When NOT to Use Patterns
 
-- **When the simple version works** — Three `if` statements are better than a Strategy pattern with one strategy.
-- **When you can't name a real second use case** — "Might need" is not a use case.
-- **When it makes the code harder to follow** — A pattern that forces readers through 5 files to understand a simple operation has failed.
-- **When the framework already handles it** — Don't re-implement what your framework provides.
+- **When the simple version works** - Three `if` statements are better than a Strategy pattern with one strategy.
+- **When you can't name a real second use case** - "Might need" is not a use case.
+- **When it makes the code harder to follow** - A pattern that forces readers through 5 files to understand a simple operation has failed.
+- **When the framework already handles it** - Don't re-implement what your framework provides.
 
 ## The Litmus Test
 

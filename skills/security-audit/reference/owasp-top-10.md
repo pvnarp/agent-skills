@@ -1,10 +1,10 @@
-# OWASP Top 10 — Quick Reference
+# OWASP Top 10 - Quick Reference
 
 Read this for detailed vulnerability descriptions, attack patterns, and remediation for each OWASP Top 10 category.
 
 ## A01: Broken Access Control
 
-**Attack**: User accesses resources or actions they shouldn't — viewing other users' data, modifying records they don't own, escalating privileges.
+**Attack**: User accesses resources or actions they shouldn't - viewing other users' data, modifying records they don't own, escalating privileges.
 
 **Check for:**
 - IDOR (Insecure Direct Object Reference): Can user A access user B's data by changing an ID in the URL/request?
@@ -42,7 +42,7 @@ Read this for detailed vulnerability descriptions, attack patterns, and remediat
 
 ## A04: Insecure Design
 
-**Attack**: Architectural flaws that can't be fixed by correct implementation — missing rate limits, no fraud controls, insufficient trust boundaries.
+**Attack**: Architectural flaws that can't be fixed by correct implementation - missing rate limits, no fraud controls, insufficient trust boundaries.
 
 **Check for:**
 - No rate limiting on expensive operations (login, signup, API calls)
@@ -80,7 +80,7 @@ Read this for detailed vulnerability descriptions, attack patterns, and remediat
 
 ## A07: Identification and Authentication Failures
 
-**Attack**: Broken authentication — credential stuffing, session hijacking, weak passwords.
+**Attack**: Broken authentication - credential stuffing, session hijacking, weak passwords.
 
 **Check for:**
 - No brute force protection (rate limiting, account lockout)

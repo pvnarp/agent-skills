@@ -72,7 +72,7 @@ for attempt in 1..MAX_RETRIES:
 - Exponential backoff with jitter (not fixed delay)
 - Cap the maximum delay
 - Set a maximum number of retries
-- Only retry idempotent operations (GET, PUT — not POST unless designed for it)
+- Only retry idempotent operations (GET, PUT - not POST unless designed for it)
 - Log each retry attempt
 
 ## Circuit Breaker
@@ -111,7 +111,7 @@ When a non-critical dependency fails, keep the core experience working:
 ### Good
 ```
 "That email address is already registered. Try logging in instead."
-"Payment failed — your card was declined. Please try a different card."
+"Payment failed - your card was declined. Please try a different card."
 "This item is no longer available."
 ```
 

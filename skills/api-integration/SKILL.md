@@ -1,6 +1,6 @@
 ---
 name: api-integration
-description: Integrates with third-party APIs and services — client design, authentication flows, rate limit handling, webhook processing, retry logic, and vendor abstraction. Use when consuming external APIs, handling webhooks, or wrapping third-party SDKs.
+description: Integrates with third-party APIs and services - client design, authentication flows, rate limit handling, webhook processing, retry logic, and vendor abstraction. Use when consuming external APIs, handling webhooks, or wrapping third-party SDKs.
 ---
 
 # API Integration
@@ -71,7 +71,7 @@ Request fails with 401
 1. Extract signature from header (e.g., X-Signature-256)
 2. Compute HMAC-SHA256 of raw request body with your webhook secret
 3. Compare (constant-time!) your computed signature with the received one
-4. Reject if mismatch — someone is spoofing webhooks
+4. Reject if mismatch - someone is spoofing webhooks
 ```
 
 **Never skip signature verification.** It's the only thing preventing attackers from injecting fake events.
@@ -106,7 +106,7 @@ Retry-After: 30               # Seconds to wait (on 429)
 
 ```
 Retryable:     429, 500, 502, 503, 504, connection timeout, DNS failure
-NOT retryable: 400, 401, 403, 404, 409, 422 (client errors — fix your request)
+NOT retryable: 400, 401, 403, 404, 409, 422 (client errors - fix your request)
 ```
 
 ```
@@ -135,7 +135,7 @@ Idempotency-Key: charge_req_abc123
 
 If the request fails ambiguously (timeout, network error), retry with the **same** idempotency key. The API returns the original result instead of creating a duplicate.
 
-**Generate idempotency keys from your domain:** `charge_{order_id}_{attempt}` — deterministic and meaningful.
+**Generate idempotency keys from your domain:** `charge_{order_id}_{attempt}` - deterministic and meaningful.
 
 ## Webhook Processing
 

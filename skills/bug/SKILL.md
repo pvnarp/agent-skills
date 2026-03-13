@@ -13,9 +13,9 @@ Before touching code, establish the facts.
 
 ```
 SYMPTOM:      [what's happening vs what should happen]
-REPRODUCIBLE: [always / sometimes / once — steps to reproduce]
+REPRODUCIBLE: [always / sometimes / once - steps to reproduce]
 ENVIRONMENT:  [OS, runtime, build type, deploy target]
-FIRST SEEN:   [when — correlate with recent deploys/changes]
+FIRST SEEN:   [when - correlate with recent deploys/changes]
 IMPACT:       [who's affected, how badly, workaround exists?]
 ```
 
@@ -42,7 +42,7 @@ Narrow the search:
 1. **Binary search in time**: `git bisect` to find the commit that introduced it.
 2. **Binary search in space**: Comment out / bypass components until the bug disappears. The last thing you re-enabled is the culprit.
 3. **Minimal reproduction**: Strip away everything unrelated. Can you trigger it in a test? In a REPL?
-4. **Read the error, really read it**: Stack traces, error codes, log messages. The answer is often in the output — read it carefully before jumping to hypotheses.
+4. **Read the error, really read it**: Stack traces, error codes, log messages. The answer is often in the output - read it carefully before jumping to hypotheses.
 
 ## Step 4: Trace Root Cause
 
@@ -70,7 +70,7 @@ User action → [handler] → [service] → [data layer] → [external system]
 
 **Fix the root cause, not the symptom.**
 
-- Minimal change — touch only what's necessary
+- Minimal change - touch only what's necessary
 - Verify the fix doesn't break related behavior (run full test suite)
 - If the fix is non-obvious, add a comment explaining WHY (the commit message explains WHAT, the comment explains WHY)
 
@@ -79,9 +79,9 @@ User action → [handler] → [service] → [data layer] → [external system]
 After fixing, harden against recurrence:
 
 1. **Add a regression test** that fails without the fix and passes with it
-2. **Check for similar bugs** — if this off-by-one exists here, does it exist in analogous code?
-3. **Add a guard** — assertion, type constraint, or validation that would catch this class of bug earlier
-4. **Improve observability** — would better logging or metrics have caught this sooner?
+2. **Check for similar bugs** - if this off-by-one exists here, does it exist in analogous code?
+3. **Add a guard** - assertion, type constraint, or validation that would catch this class of bug earlier
+4. **Improve observability** - would better logging or metrics have caught this sooner?
 
 ## Output
 
@@ -89,7 +89,7 @@ After fixing, harden against recurrence:
 BUG: [concise description]
 CATEGORY: [input / logic / data / network / concurrency / lifecycle / integration]
 ROOT CAUSE: [what's actually wrong and why it produces the symptom]
-FIX: [specific code change — file:line, what to change]
+FIX: [specific code change - file:line, what to change]
 REGRESSION TEST: [test that catches this]
 SIMILAR RISKS: [other places in the codebase with the same pattern]
 PREVENTION: [guard, validation, or process change to prevent recurrence]

@@ -19,7 +19,7 @@ Logs are for answering questions after the fact. Every log line should help answ
 
 ### Rules
 - **ERROR**: If no one needs to do anything about it, it's not an error. Connection retries that succeed? WARN.
-- **INFO**: Should tell the story at a glance. Read just the INFO logs — can you understand what happened?
+- **INFO**: Should tell the story at a glance. Read just the INFO logs - can you understand what happened?
 - **DEBUG**: Never in production by default. Enable per-service or per-request when needed.
 - Production should run at INFO level. DEBUG/TRACE enabled temporarily for investigation.
 
@@ -124,11 +124,11 @@ logger.info("order_placed", order_id="ord_789")
 
 When investigating an issue:
 
-1. **Start with the request ID** — find all logs for that request
-2. **Read chronologically** — understand the sequence of events
-3. **Look for the gap** — where does the expected sequence break?
-4. **Check timing** — are there unexpected delays between steps?
-5. **Widen the scope** — same error from other requests? Same time? Same user?
+1. **Start with the request ID** - find all logs for that request
+2. **Read chronologically** - understand the sequence of events
+3. **Look for the gap** - where does the expected sequence break?
+4. **Check timing** - are there unexpected delays between steps?
+5. **Widen the scope** - same error from other requests? Same time? Same user?
 
 ## Anti-Patterns
 

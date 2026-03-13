@@ -44,10 +44,10 @@ An API is a contract. Breaking changes break trust. Design for the long term.
 ### Requests
 - Required fields are required. Don't silently default missing required data.
 - Validate early, fail fast. Return all validation errors at once, not one at a time.
-- Accept only what you need. Ignore extra fields or reject them — pick a policy and be consistent.
+- Accept only what you need. Ignore extra fields or reject them - pick a policy and be consistent.
 
 ### Responses
-- Consistent envelope (or no envelope — just be consistent):
+- Consistent envelope (or no envelope - just be consistent):
   ```json
   { "data": { ... }, "meta": { "page": 1, "total": 42 } }
   ```
@@ -100,7 +100,7 @@ GET /posts?page=2&per_page=20
 
 - Version when you make breaking changes (removed fields, changed types, new required params).
 - Don't version for additive changes (new optional fields, new endpoints).
-- URL path versioning: `/v1/users`, `/v2/users` — simplest, most visible.
+- URL path versioning: `/v1/users`, `/v2/users` - simplest, most visible.
 - Support at most 2 versions simultaneously. Old version gets a sunset date.
 
 ## Rate Limiting

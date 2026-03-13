@@ -1,6 +1,6 @@
 ---
 name: feature-flag-ops
-description: Manages the full lifecycle of feature flags — creation, progressive rollout, kill switches, percentage ramps, user targeting, and cleanup. Use when releasing features behind flags, managing rollouts, or cleaning up stale flags.
+description: Manages the full lifecycle of feature flags - creation, progressive rollout, kill switches, percentage ramps, user targeting, and cleanup. Use when releasing features behind flags, managing rollouts, or cleaning up stale flags.
 ---
 
 # Feature Flag Operations
@@ -21,7 +21,7 @@ FLAG NAME: enable_new_checkout
 TYPE: release (temporary) / operational (permanent) / experiment (A/B test)
 DEFAULT: false (OFF)
 OWNER: [who's responsible for this flag]
-CLEANUP DATE: [date to remove the flag — set it NOW]
+CLEANUP DATE: [date to remove the flag - set it NOW]
 ```
 
 ### 2. Test
@@ -31,10 +31,10 @@ CLEANUP DATE: [date to remove the flag — set it NOW]
 
 ### 3. Ramp (Progressive Rollout)
 ```
-Day 1: 1% of users (canary — catch crashes)
-Day 2: 5% of users (small sample — check metrics)
-Day 3: 25% of users (moderate — verify at scale)
-Day 5: 50% of users (large — final validation)
+Day 1: 1% of users (canary - catch crashes)
+Day 2: 5% of users (small sample - check metrics)
+Day 3: 25% of users (moderate - verify at scale)
+Day 5: 50% of users (large - final validation)
 Day 7: 100% of users (full rollout)
 ```
 
@@ -47,7 +47,7 @@ At each stage:
 ### 4. Full Rollout
 Flag is ON for 100% of users. Feature is fully released.
 
-### 5. Cleanup (**Critical — Don't Skip**)
+### 5. Cleanup (**Critical - Don't Skip**)
 ```
 1. Remove the flag check from code (always return the "ON" path)
 2. Remove the "OFF" code path entirely

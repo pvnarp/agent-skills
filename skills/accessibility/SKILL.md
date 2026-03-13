@@ -5,12 +5,12 @@ description: Audits web and mobile applications for accessibility compliance (WC
 
 # Accessibility Audit
 
-Accessibility isn't a feature — it's a quality bar. If it doesn't work with a keyboard, a screen reader, or low vision, it's broken.
+Accessibility isn't a feature - it's a quality bar. If it doesn't work with a keyboard, a screen reader, or low vision, it's broken.
 
 ## Quick Checks (Do These First)
 
 ### 1. Keyboard Navigation
-- [ ] Tab through the entire page — can you reach every interactive element?
+- [ ] Tab through the entire page - can you reach every interactive element?
 - [ ] Tab order follows visual order (no jumping around)
 - [ ] Focus indicator is visible on every focused element
 - [ ] Escape closes modals/popups and returns focus to trigger
@@ -105,7 +105,7 @@ ARIA is a last resort, not a first choice. Semantic HTML first.
 | Normal text (< 18px) | 4.5:1 | Required |
 | Large text (≥ 18px bold or ≥ 24px) | 3:1 | Required |
 | UI components (borders, icons) | 3:1 | Required |
-| Decorative elements | No requirement | — |
+| Decorative elements | No requirement | - |
 
 Tools: Chrome DevTools (Inspect → color picker shows ratio), axe DevTools extension, WebAIM Contrast Checker.
 
@@ -124,8 +124,8 @@ Tools: Chrome DevTools (Inspect → color picker shows ratio), axe DevTools exte
 ## Output
 
 ```
-[CRITICAL] — [element/page] — [issue] — [WCAG criterion] — [fix]
-[SERIOUS]  — [element/page] — [issue] — [WCAG criterion] — [fix]
-[MODERATE] — [element/page] — [issue] — [WCAG criterion] — [fix]
-[MINOR]    — [element/page] — [issue] — [WCAG criterion] — [fix]
+[CRITICAL] - [element/page] - [issue] - [WCAG criterion] - [fix]
+[SERIOUS]  - [element/page] - [issue] - [WCAG criterion] - [fix]
+[MODERATE] - [element/page] - [issue] - [WCAG criterion] - [fix]
+[MINOR]    - [element/page] - [issue] - [WCAG criterion] - [fix]
 ```

@@ -42,17 +42,17 @@ PORT=3000
 
 - SCREAMING_SNAKE_CASE
 - Prefixed by service/subsystem
-- Descriptive (not `DB_P` — use `DATABASE_POOL_SIZE`)
+- Descriptive (not `DB_P` - use `DATABASE_POOL_SIZE`)
 
 ### .env Files
 ```bash
-# .env.example (committed — template with dummy values)
+# .env.example (committed - template with dummy values)
 DATABASE_URL=postgres://localhost:5432/myapp_dev
 REDIS_URL=redis://localhost:6379
 SECRET_KEY=change-me-in-production
 LOG_LEVEL=debug
 
-# .env (git-ignored — actual values)
+# .env (git-ignored - actual values)
 DATABASE_URL=postgres://localhost:5432/myapp_dev
 REDIS_URL=redis://localhost:6379
 SECRET_KEY=actual-dev-secret

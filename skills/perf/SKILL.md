@@ -7,7 +7,7 @@ description: Performs performance audits. Checks response times, memory usage, C
 
 ## Response Time / Throughput
 
-- Identify hot paths — what runs most frequently?
+- Identify hot paths - what runs most frequently?
 - Flag any blocking I/O on critical paths (network calls, disk reads, DB queries in request handlers)
 - Check for N+1 query patterns
 - Verify appropriate use of caching
@@ -54,9 +54,9 @@ description: Performs performance audits. Checks response times, memory usage, C
 ## Output
 
 ```
-[CRITICAL] file:line — description — impact — fix
-[WARNING]  file:line — description — impact — fix
-[OK]       area — looks good because...
+[CRITICAL] file:line - description - impact - fix
+[WARNING]  file:line - description - impact - fix
+[OK]       area - looks good because...
 ```
 
 End with: biggest risks, top 3 priorities, estimated impact of each fix.

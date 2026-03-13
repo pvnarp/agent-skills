@@ -5,12 +5,12 @@ description: Guides internationalization (i18n) and localization (l10n) implemen
 
 # Internationalization (i18n)
 
-i18n is architecture. l10n is content. Get the architecture right first — adding languages later becomes trivial.
+i18n is architecture. l10n is content. Get the architecture right first - adding languages later becomes trivial.
 
 ## Core Principles
 
 1. **No hardcoded user-facing strings.** Every string the user sees comes from a translation file.
-2. **Locale-aware formatting.** Dates, numbers, currency, plurals — never format these yourself.
+2. **Locale-aware formatting.** Dates, numbers, currency, plurals - never format these yourself.
 3. **Design for expansion.** German text is ~30% longer than English. UI must accommodate.
 4. **Separate translation from code.** Translators edit translation files, not source code.
 
@@ -47,7 +47,7 @@ formatDate(date, { locale })             → "January 15, 2024" / "15. Januar 20
 **Rules:**
 - Keys are hierarchical and descriptive (`cart.item_count`, not `str_47`)
 - Keep translations close to where they're used (per-page or per-component bundles for large apps)
-- English is the source of truth — other locales are translations of it
+- English is the source of truth - other locales are translations of it
 - Include context comments for translators when meaning is ambiguous
 
 ## Pluralization
@@ -149,7 +149,7 @@ html[dir="rtl"] { direction: rtl; }
 | Mistake | Problem | Fix |
 |---------|---------|-----|
 | Concatenating translated strings | "Hello " + name + "!" breaks in other languages (word order differs) | Use interpolation: `t('hello', { name })` |
-| Hardcoded date format | "01/02/2024" — is that Jan 2 or Feb 1? | Use `Intl.DateTimeFormat` |
+| Hardcoded date format | "01/02/2024" - is that Jan 2 or Feb 1? | Use `Intl.DateTimeFormat` |
 | Assuming text length | German/Finnish can be 30-50% longer | Design flexible layouts |
 | Translating dev-facing text | Error codes, log messages | Only translate user-facing text |
 | Image with embedded text | Can't translate | Use text overlays or separate images per locale |

@@ -5,7 +5,7 @@ description: Executes safe rollbacks across code, database, config, and feature 
 
 # Rollback
 
-The fastest way to end an incident is often to undo the change that caused it. But rollbacks have their own failure modes — especially when data has changed.
+The fastest way to end an incident is often to undo the change that caused it. But rollbacks have their own failure modes - especially when data has changed.
 
 ## Decision: Rollback vs Fix Forward
 
@@ -18,7 +18,7 @@ Is the fix obvious and small (< 15 min)?
       NO  → Rollback the deployment
         Were database migrations applied?
           YES → Assess if migration is reversible (see below)
-          NO  → Clean code rollback — safest option
+          NO  → Clean code rollback - safest option
 ```
 
 ### When to Rollback
@@ -38,7 +38,7 @@ Is the fix obvious and small (< 15 min)?
 ### Revert the Deployment
 ```bash
 # Option 1: Redeploy the previous version
-# (Best — deploys a known-good artifact)
+# (Best - deploys a known-good artifact)
 deploy --version <previous-version>
 
 # Option 2: Git revert + fast deploy
@@ -84,12 +84,12 @@ The hard one. Data changes aren't automatically reversible.
 When bad code wrote wrong data:
 
 ```
-1. STOP THE BLEEDING — disable the code path (feature flag, rollback)
-2. ASSESS DAMAGE — what records are affected? Query for anomalies.
-3. DETERMINE CORRECT STATE — can you derive correct values from logs, events, or audit trail?
-4. FIX DATA — scripted repair (never manual edits)
-5. VERIFY — query to confirm all affected records are fixed
-6. PREVENT — add validation to prevent bad data from being written again
+1. STOP THE BLEEDING - disable the code path (feature flag, rollback)
+2. ASSESS DAMAGE - what records are affected? Query for anomalies.
+3. DETERMINE CORRECT STATE - can you derive correct values from logs, events, or audit trail?
+4. FIX DATA - scripted repair (never manual edits)
+5. VERIFY - query to confirm all affected records are fixed
+6. PREVENT - add validation to prevent bad data from being written again
 ```
 
 ## Config Rollback
@@ -105,17 +105,17 @@ git revert <config-change-commit>
 # Toggle the flag off (instant, no deploy needed)
 ```
 
-Config rollback should be the fastest of all — no build, no deploy.
+Config rollback should be the fastest of all - no build, no deploy.
 
 ## Feature Flag Rollback
 
-The safest rollback — no deployment needed.
+The safest rollback - no deployment needed.
 
 ```
 1. Toggle the flag OFF in your flag management system
 2. Effect is immediate for new requests
 3. Verify: feature is disabled, baseline behavior restored
-4. Investigate at leisure — the incident is over
+4. Investigate at leisure - the incident is over
 ```
 
 This is why feature flags exist. If a feature is behind a flag, rollback is a button click.
@@ -126,11 +126,11 @@ When multiple services were deployed together:
 
 ```
 1. Identify which service(s) are actually broken
-   (don't roll back everything — that causes more disruption)
+   (don't roll back everything - that causes more disruption)
 2. Rollback in reverse deployment order
    (last deployed → first rolled back)
 3. Check cross-service API compatibility at each step
-   (old Service A + new Service B — does it work?)
+   (old Service A + new Service B - does it work?)
 4. Verify inter-service communication after each rollback
 ```
 
