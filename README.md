@@ -100,45 +100,25 @@ For the full spec, see [Agent Skills Overview](https://platform.claude.com/docs/
 ## Quick Start
 
 ```bash
-# Install all 49 skills into your project
+# Copy all skills into your project
 git clone https://github.com/YOUR_USERNAME/agent-skills.git /tmp/agent-skills
 cp -r /tmp/agent-skills/skills/ .claude/skills/
+
+# Or copy individual skills
+cp -r /tmp/agent-skills/skills/review/ .claude/skills/review/
 ```
 
-Or install a subset:
+### Install globally (all projects)
 
 ```bash
-# Backend only (API, database, security, caching, deployment)
-BUNDLE=backend ./install.sh
-
-# Frontend only (state, a11y, i18n, review, testing)
-BUNDLE=frontend ./install.sh
-
-# DevOps only (CI/CD, containers, IaC, monitoring, rollback)
-BUNDLE=devops ./install.sh
+cp -r /tmp/agent-skills/skills/* ~/.claude/skills/
 ```
 
-### Bundles
-
-| Bundle | Skills | Focus |
-|--------|--------|-------|
-| **all** (default) | 49 | Everything |
-| **backend** | 21 | Architecture, APIs, databases, security, caching, deployment |
-| **frontend** | 12 | State management, accessibility, i18n, review, testing |
-| **devops** | 14 | CI/CD, containers, IaC, monitoring, incident response |
-
-### Other Install Methods
+### Symlink (stays up to date with pulls)
 
 ```bash
-# Install globally (all projects)
-INSTALL_DIR=~/.claude/skills cp -r skills/* ~/.claude/skills/
-
-# Symlink (always up to date)
 git clone https://github.com/YOUR_USERNAME/agent-skills.git ~/.agent-skills
 ln -s ~/.agent-skills/skills/ your-project/.claude/skills
-
-# Cherry-pick individual skills
-cp -r skills/review/ your-project/.claude/skills/review/
 ```
 
 ## Customization
