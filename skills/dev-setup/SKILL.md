@@ -2,6 +2,7 @@
 name: dev-setup
 description: Sets up the development environment on a new workstation. Covers required tools, dependencies, configuration, and common troubleshooting. Use when onboarding to a project or troubleshooting build environment issues.
 disable-model-invocation: true
+argument-hint: "[language-or-framework]"
 ---
 
 # Dev Environment Setup

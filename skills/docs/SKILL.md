@@ -2,6 +2,7 @@
 name: docs
 description: Generates and reviews technical documentation including API docs, architecture decision records, runbooks, and inline code documentation. Use when writing docs, reviewing doc coverage, or creating onboarding materials.
 disable-model-invocation: true
+argument-hint: "[adr|runbook|api-docs|review]"
 ---
 
 # Documentation

@@ -2,6 +2,7 @@
 name: phase-gate
 description: Evaluates whether the current development phase is complete and ready to move to the next phase. Checks deliverables and gate criteria against the project plan. Use when assessing milestone readiness or planning the next phase.
 disable-model-invocation: true
+argument-hint: "[phase-name]"
 ---
 
 # Phase Gate Check

@@ -2,6 +2,7 @@
 name: estimate
 description: Breaks down work into estimable units and identifies risks. Produces task breakdowns with complexity assessment, dependency mapping, and risk flags. Use when planning sprints, estimating features, or scoping projects.
 disable-model-invocation: true
+argument-hint: "[feature-or-task-description]"
 ---
 
 # Work Estimation

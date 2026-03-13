@@ -2,6 +2,7 @@
 name: qa
 description: Generates structured QA and user testing session guides with observation checklists, success metrics, and red flags. Adapts to current build state. Use when preparing for or analyzing a QA session or user test.
 disable-model-invocation: true
+argument-hint: "[feature-or-area-to-test]"
 ---
 
 # QA & User Testing Guide

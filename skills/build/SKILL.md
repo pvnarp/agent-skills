@@ -2,6 +2,7 @@
 name: build
 description: Helps build, run, test, and deploy the project. Provides common commands, environment checks, and release checklists. Use when building, deploying, or troubleshooting build issues.
 disable-model-invocation: true
+argument-hint: "[build|test|deploy|release]"
 ---
 
 # Build & Deploy

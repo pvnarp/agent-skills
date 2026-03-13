@@ -5,36 +5,69 @@ description: Reviews code for correctness, performance, security, and maintainab
 
 # Code Review
 
-## Performance
-- **Hot paths identified**: Are frequently-called functions optimized? No unnecessary allocations, I/O, or blocking calls in tight loops.
-- **Algorithmic complexity**: Is the time/space complexity appropriate? Flag O(n^2) or worse where O(n) or O(n log n) is possible.
-- **Resource management**: Are connections, file handles, and streams properly closed? No leaks.
-- **Caching**: Are expensive computations cached where appropriate? Are caches invalidated correctly?
+Review every changed file. Focus on what matters: bugs, security holes, performance traps, and maintainability. Skip trivia.
+
+## Review Order
+
+1. **Understand intent** — Read the PR description / commit message first. What problem is being solved?
+2. **Architecture** — Do the structural changes make sense? Right files, right layers, right abstractions?
+3. **Correctness** — Does the code do what it claims? Edge cases? Error handling?
+4. **Security** — Any new attack surface? Input validation? Auth checks?
+5. **Performance** — Any hot-path regressions? Unnecessary allocations, queries, or I/O?
+6. **Readability** — Will the next person understand this in 6 months?
 
 ## Correctness
-- **Edge cases**: Null/empty inputs, boundary values, overflow, off-by-one errors.
-- **Error handling**: Are errors caught, logged, and handled appropriately? No swallowed exceptions.
-- **Concurrency**: Race conditions, deadlocks, shared mutable state without synchronization.
-- **State management**: Is state modified in expected places? No unintended side effects.
+
+- **Edge cases**: Null/empty inputs, boundary values, overflow, off-by-one, empty collections, concurrent access.
+- **Error handling**: Are errors caught, logged, and handled? No swallowed exceptions. Errors propagated to callers who can act on them.
+- **Concurrency**: Race conditions, deadlocks, shared mutable state without synchronization. Check: is this accessed from multiple threads?
+- **State management**: State modified in expected places only. No unintended side effects. State transitions are valid.
+- **Type safety**: Are types used to prevent invalid states? Could a stronger type eliminate a class of bugs?
 
 ## Security
-- **Input validation**: Is user input sanitized? SQL injection, XSS, command injection risks?
-- **Authentication/authorization**: Are access controls in place and checked?
-- **Secrets**: No hardcoded passwords, API keys, or tokens in code.
-- **Dependencies**: Are new dependencies from trusted sources? Known vulnerabilities?
+
+- **Input validation**: User input sanitized at the boundary? SQL injection, XSS, command injection, path traversal risks.
+- **Authentication/authorization**: Access controls checked before every protected operation. No "confused deputy" problems.
+- **Secrets**: No hardcoded passwords, API keys, or tokens. No secrets in logs. Secrets loaded from env/vault only.
+- **Dependencies**: New dependencies from trusted sources? Known CVEs? Minimal scope (don't add a 50KB lib for one function)?
+- **Data exposure**: API responses not leaking internal IDs, stack traces, or data the caller shouldn't see.
+
+## Performance
+
+- **Hot paths**: Frequently-called functions free of unnecessary allocations, I/O, or blocking calls.
+- **Algorithmic complexity**: Flag O(n²) or worse where O(n) or O(n log n) is achievable. Watch nested loops over collections.
+- **Database**: N+1 queries? Missing indexes for new query patterns? Unbounded result sets?
+- **Resource management**: Connections, file handles, streams properly closed? Timeouts set on external calls?
+- **Caching**: Expensive computations cached where appropriate? Caches invalidated correctly? Cache stampede possible?
 
 ## Code Quality
-- **Follows project conventions**: Naming, file structure, patterns consistent with existing code.
-- **Readable**: Could someone unfamiliar with this code understand it? Clear variable/function names.
-- **No premature abstractions**: Is the complexity justified by actual requirements?
-- **DRY without over-abstraction**: Duplication is better than the wrong abstraction.
 
-## Do NOT Flag
-- Missing docs on obvious code.
-- Patterns that add complexity without solving a real problem.
-- Stylistic preferences not established in the project.
-- Features beyond the requirements.
+- **Follows project conventions**: Naming, file structure, patterns consistent with existing code.
+- **Readable**: Clear variable/function names. Could someone unfamiliar understand it? Intent obvious from code structure.
+- **Right abstraction level**: Not over-engineered (premature abstraction) or under-engineered (copy-paste everywhere).
+- **Test coverage**: New behavior has tests. Changed behavior has updated tests. Tests test behavior, not implementation.
+- **No dead code**: Commented-out code, unused imports, unreachable branches removed.
+
+## What NOT to Flag
+
+- Style preferences not established in the project — defer to linter/formatter.
+- Missing docs on self-documenting code.
+- "I would have done it differently" when the approach is valid.
+- Patterns that add complexity without solving a current problem.
 
 ## Output Format
 
-Group by severity: **CRITICAL** / **WARNING** / **NITPICK**. For each: file, line, problem, concrete fix.
+Group findings by severity. For each finding: file, line, what's wrong, concrete fix.
+
+```
+### CRITICAL (must fix before merge)
+- `file.ts:42` — SQL injection via unsanitized `userId` param. Use parameterized query.
+
+### WARNING (should fix, potential issue)
+- `service.py:108` — N+1 query in loop. Prefetch related objects or batch the query.
+
+### SUGGESTION (take or leave)
+- `handler.go:55` — `processItems` could return early on empty input to avoid unnecessary setup.
+```
+
+**If everything looks good, say so.** A clean review is a valid outcome — don't invent issues to justify the review.
