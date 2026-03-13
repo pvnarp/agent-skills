@@ -101,7 +101,7 @@ For the full spec, see [Agent Skills Overview](https://platform.claude.com/docs/
 
 ```bash
 # Copy all skills into your project
-git clone https://github.com/YOUR_USERNAME/agent-skills.git /tmp/agent-skills
+git clone https://github.com/pvnarp/agent-skills.git /tmp/agent-skills
 cp -r /tmp/agent-skills/skills/ .claude/skills/
 
 # Or copy individual skills
@@ -117,7 +117,7 @@ cp -r /tmp/agent-skills/skills/* ~/.claude/skills/
 ### Symlink (stays up to date with pulls)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/agent-skills.git ~/.agent-skills
+git clone https://github.com/pvnarp/agent-skills.git ~/.agent-skills
 ln -s ~/.agent-skills/skills/ your-project/.claude/skills
 ```
 
