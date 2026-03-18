@@ -65,6 +65,11 @@ description: Performs security audits against OWASP Top 10 and common vulnerabil
 - [ ] Unnecessary ports/services not exposed
 - [ ] Error pages don't reveal stack traces or versions
 
+## Utility Scripts
+
+- `scripts/scan_secrets.sh [dir]` - Scan for hardcoded secrets (API keys, passwords, tokens, private keys, connection strings).
+- `scripts/check_deps.sh [dir]` - Detect project type and run the appropriate dependency audit tool (npm audit, pip-audit, cargo audit, etc.).
+
 ## Output
 
 ```

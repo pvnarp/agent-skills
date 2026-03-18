@@ -197,6 +197,8 @@ PR merged to main:
 - Plan output visible in PR (reviewers see what will change)
 - State locking prevents concurrent applies
 
+> Reference: `reference/iac-patterns.md` - tool comparison, state management strategies, module patterns, common resource table, drift remediation, secrets handling, tagging strategy.
+
 ## Review Checklist
 
 - [ ] Plan reviewed - no unexpected destroys or recreates

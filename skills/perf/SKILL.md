@@ -51,6 +51,10 @@ description: Performs performance audits. Checks response times, memory usage, C
 - Timeouts configured (no infinite waits)
 - Retry logic with backoff (no retry storms)
 
+## Utility Scripts
+
+- `scripts/find_hot_spots.sh [dir]` - Find long functions (100+ lines), deeply nested loops, perf-related TODOs, and large files.
+
 ## Output
 
 ```

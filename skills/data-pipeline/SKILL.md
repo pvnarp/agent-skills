@@ -7,6 +7,8 @@ description: Designs ETL/ELT pipelines, batch processing, and data flows between
 
 A pipeline that runs once and works is easy. A pipeline that runs daily for years and never silently loses data is hard. Design for the latter.
 
+> Reference: `reference/pipeline-patterns.md` - ETL vs ELT, batch vs streaming, data quality checks, backfill strategies, idempotent writes by DB type.
+
 ## Pipeline Types
 
 | Type | Pattern | Use Case |

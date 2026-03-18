@@ -147,3 +147,7 @@ Review monthly. Update status. Celebrate paydowns.
 | Gold plating as debt paydown | "Refactoring" that's really over-engineering | Scope debt fixes tightly. Fix the problem, not the world. |
 | Only fixing debt when it breaks | Reactive, not proactive | Schedule regular paydown |
 | No business justification | Debt paydown gets deprioritized | Frame in business terms (cost, risk, speed) |
+
+## Utility Scripts
+
+- `scripts/debt_inventory.sh [directory]` - Scan for TODO/FIXME/HACK/WORKAROUND/XXX/TEMP comments, files over 500 lines, and large functions. Groups by file with category counts.

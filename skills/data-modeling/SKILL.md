@@ -7,6 +7,8 @@ description: Designs domain models, entity relationships, and data shapes before
 
 Model the domain, not the UI, not the database, not the API. The domain model is upstream of everything - get it wrong and every layer inherits the mistake.
 
+> Reference: `reference/modeling-patterns.md` - Normalization levels, relationship patterns, soft delete, audit trails, ID types, polymorphic associations, temporal data.
+
 ## Step 1: Identify Entities
 
 An entity is a thing with identity that changes over time.

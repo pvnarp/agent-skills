@@ -210,6 +210,8 @@ trivy image myimage:latest          # Trivy
 snyk container test myimage:latest  # Snyk
 ```
 
+> Reference: `reference/container-patterns.md` - base image comparison, multi-stage builds by language, layer caching, health checks, security checklist, resource limits, Compose vs Kubernetes.
+
 ## Review Checklist
 
 - [ ] Multi-stage build (build tools not in production image)

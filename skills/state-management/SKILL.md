@@ -7,6 +7,8 @@ description: Designs client-side state architecture - what lives where, how it s
 
 Every UI bug is a state bug. The component rendered the wrong thing because it had the wrong data. The question is always: where should this state live, and how does it stay correct?
 
+> Reference: `reference/state-patterns.md` - State location decision tree, framework comparison, derived state, optimistic updates, state machines, common bugs.
+
 ## Where State Lives
 
 ### The Decision Matrix

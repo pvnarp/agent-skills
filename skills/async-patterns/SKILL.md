@@ -187,6 +187,8 @@ User places order (Order service: order = PLACED)
 - Design reads to tolerate stale data ("last updated 5s ago")
 - Use compensating actions for failures (if payment fails after order created → cancel order)
 
+> Reference: `reference/queue-patterns.md` - Queue comparison tables, delivery guarantees, backpressure strategies, idempotency patterns.
+
 ## Technology Choices
 
 | Tool | Type | Best For |

@@ -127,6 +127,8 @@ worker.queue.depth.count
 | Uptime | Pingdom, UptimeRobot, Checkly |
 | Dashboards | Grafana, Datadog, CloudWatch |
 
+> Reference: `reference/alerting-patterns.md` - golden signals by service type, severity levels, alert fatigue prevention, SLO/SLI templates, dashboard layouts, PromQL patterns, escalation decision tree.
+
 ## Monitoring Maturity Checklist
 
 ### Level 1: Basic

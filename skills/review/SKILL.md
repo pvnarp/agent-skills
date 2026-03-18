@@ -79,6 +79,10 @@ Run through each pass in order. Each pass builds on context from the previous on
 - Patterns that add complexity without solving a current problem.
 - Nits on code you didn't change (unless it's a bug).
 
+## Utility Scripts
+
+- `scripts/complexity_check.sh [dir]` - Find long functions (50+ lines), deep nesting (4+ levels), files with many functions (10+), and long parameter lists (5+ params).
+
 ## Output Format
 
 Group findings by severity. For each finding: file, line, what's wrong, concrete fix.

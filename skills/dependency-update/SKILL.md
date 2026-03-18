@@ -103,3 +103,7 @@ RECOMMENDED UPDATE ORDER:
 BREAKING CHANGES TO ADDRESS:
   [package] - [what changes] - [files affected]
 ```
+
+## Utility Scripts
+
+- `scripts/dep_age.sh [directory]` - Detect project type (npm/Python/Go/Rust) and list dependencies with current versions. Uses package manager tooling for outdated checks when available.

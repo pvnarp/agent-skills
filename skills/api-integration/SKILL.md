@@ -202,6 +202,8 @@ Most APIs have sandbox environments. Use them in staging:
 - Stripe test mode, Twilio test credentials, etc.
 - Never call production APIs from tests
 
+> Reference: `reference/integration-patterns.md` - rate limiting strategies, auth pattern comparison, webhook reliability, circuit breaker, SDK vs HTTP decision, vendor API patterns, timeout strategy.
+
 ## Anti-Patterns
 
 | Anti-Pattern | Problem | Fix |

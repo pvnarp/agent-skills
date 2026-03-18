@@ -150,3 +150,7 @@ When investigating an issue:
 - [ ] Error logs include enough context to diagnose without reproducing
 - [ ] Log volume manageable (no hot-path logging in production)
 - [ ] Log retention configured per environment
+
+## Utility Scripts
+
+- `scripts/log_audit.sh [directory]` - Find unstructured log statements, logs missing context, potential secrets in logs, and log level usage. Supports JS/TS, Python, Go, and Java.

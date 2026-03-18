@@ -55,6 +55,10 @@ src/
       └── e2e/       # Full system tests
 ```
 
+## Utility Scripts
+
+- `scripts/coverage_gaps.sh [dir]` - Find source files that have no corresponding test file.
+
 ## Coverage Targets
 
 | Area | Target | Rationale |
